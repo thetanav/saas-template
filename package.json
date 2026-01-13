@@ -16,6 +16,7 @@
     "@elysiajs/openapi": "^1.4.13",
     "@prisma/adapter-pg": "^7.2.0",
     "@prisma/client": "^7.2.0",
+    "@vercel/og": "^0.8.6",
     "better-auth": "^1.4.9",
     "dodopayments": "^2.13.1",
     "elysia": "^1.4.19",

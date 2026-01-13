@@ -1,3 +1,31 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "What is Shipkit? - Production-Ready SaaS Template",
+  description: "Learn about Shipkit: a complete SaaS template that saves you 12-20 hours of setup work with built-in authentication, database, payments, and Vercel deployment.",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://shipkit.dev/shipkit-info",
+    title: "What is Shipkit? - Production-Ready SaaS Template",
+    description: "A complete SaaS template that saves you 12-20 hours of setup work.",
+    images: [
+      {
+        url: "/shipkit-info/og",
+        width: 1200,
+        height: 630,
+        alt: "What is Shipkit?",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "What is Shipkit? - Production-Ready SaaS Template",
+    description: "A complete SaaS template that saves you 12-20 hours of setup work.",
+    images: ["/shipkit-info/og"],
+  },
+};
+
 export default function ShipkitInfo() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 dark:from-slate-950 dark:via-slate-900 dark:to-blue-950 py-16">

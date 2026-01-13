@@ -1,3 +1,31 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Shipkit - Ship Your SaaS in Minutes, Not Weeks",
+  description: "Production-ready SaaS template with authentication, database, payments, and more. Save 12-20 hours of setup work. 100% type safe, 0 configuration, free forever.",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://shipkit.dev/shipkit-landing",
+    title: "Shipkit - Ship Your SaaS in Minutes, Not Weeks",
+    description: "Production-ready SaaS template with authentication, database, payments, and more.",
+    images: [
+      {
+        url: "/shipkit-landing/og",
+        width: 1200,
+        height: 630,
+        alt: "Shipkit - Production-Ready SaaS Template",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Shipkit - Ship Your SaaS in Minutes, Not Weeks",
+    description: "Production-ready SaaS template with authentication, database, payments, and more.",
+    images: ["/shipkit-landing/og"],
+  },
+};
+
 export default function ShipkitLanding() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 dark:from-slate-950 dark:via-slate-900 dark:to-blue-950">
