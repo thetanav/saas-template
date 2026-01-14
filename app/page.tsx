@@ -1,8 +1,17 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import {
+  IconBook2,
+  IconBrandSpeedtest,
+  IconChartBar,
+  IconCreditCardPay,
+  IconLock,
+  IconRocket,
+  IconStack2,
+} from "@tabler/icons-react";
 import { Inter } from "next/font/google";
 import Image from "next/image";
+import { useMemo, useState } from "react";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -14,34 +23,34 @@ type TechLogo = {
 
 const features = [
   {
-    icon: "⚡",
+    Icon: IconBrandSpeedtest,
     title: "Production-Ready",
     description:
       "Fully configured auth, billing, and database. Zero boilerplate.",
   },
   {
-    icon: "🔐",
+    Icon: IconLock,
     title: "Authentication Built-In",
     description: "Email/password auth with Better Auth. Secure by default.",
   },
   {
-    icon: "💳",
+    Icon: IconCreditCardPay,
     title: "Billing Ready",
     description:
       "Dodo Payments integration with checkout, portal, and webhooks.",
   },
   {
-    icon: "📊",
+    Icon: IconChartBar,
     title: "Modern Stack",
     description: "Next.js 16, React 19, Prisma, PostgreSQL, Tailwind CSS 4.",
   },
   {
-    icon: "🚀",
+    Icon: IconRocket,
     title: "Deploy in Minutes",
     description: "One-click deploy to Vercel. Works with any Node/Bun host.",
   },
   {
-    icon: "📖",
+    Icon: IconBook2,
     title: "Well Documented",
     description:
       "Clear setup instructions, API examples, and customization guides.",
@@ -245,10 +254,11 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
-              <div className="text-4xl mb-4">🏗️</div>
-              <h3 className="text-xl font-semibold mb-3">Full Stack</h3>
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
+                <IconStack2 aria-hidden className="mb-4 h-12 w-12 text-blue-300" />
+                <h3 className="mb-3 text-xl font-semibold">Full Stack</h3>
+
               <ul className="text-zinc-400 space-y-2 text-sm">
                 <li>✓ Next.js 16 App Router</li>
                 <li>✓ React 19</li>
@@ -257,9 +267,10 @@ export default function Home() {
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
-              <div className="text-4xl mb-4">🔐</div>
-              <h3 className="text-xl font-semibold mb-3">Auth & Billing</h3>
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
+                <IconLock aria-hidden className="mb-4 h-12 w-12 text-blue-300" />
+                <h3 className="mb-3 text-xl font-semibold">Auth & Billing</h3>
+
               <ul className="text-zinc-400 space-y-2 text-sm">
                 <li>✓ Better Auth (email/password)</li>
                 <li>✓ Dodo Payments checkout</li>
@@ -268,9 +279,10 @@ export default function Home() {
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
-              <div className="text-4xl mb-4">🚀</div>
-              <h3 className="text-xl font-semibold mb-3">Ready to Deploy</h3>
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
+                <IconRocket aria-hidden className="mb-4 h-12 w-12 text-blue-300" />
+                <h3 className="mb-3 text-xl font-semibold">Ready to Deploy</h3>
+
               <ul className="text-zinc-400 space-y-2 text-sm">
                 <li>✓ Works with Vercel, Render, Fly.io</li>
                 <li>✓ Environment configs included</li>
@@ -292,17 +304,23 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {features.map((feature, i) => (
-              <div
-                key={i}
-                className="rounded-2xl border border-white/10 bg-white/5 p-8 hover:bg-white/10 transition">
-                <div className="text-4xl mb-4">{feature.icon}</div>
-                <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-                <p className="text-zinc-400">{feature.description}</p>
-              </div>
-            ))}
-          </div>
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+              {features.map((feature, i) => (
+                <div
+                  key={i}
+                  className="rounded-2xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
+                >
+                  <feature.Icon
+                    aria-hidden
+                    className="mb-4 h-12 w-12 text-blue-300"
+                    stroke={1.5}
+                  />
+                  <h3 className="mb-2 text-xl font-semibold">{feature.title}</h3>
+                  <p className="text-zinc-400">{feature.description}</p>
+                </div>
+              ))}
+            </div>
+
         </div>
       </section>
 
